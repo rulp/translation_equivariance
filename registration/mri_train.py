@@ -197,7 +197,7 @@ def train(args):
             torch.save(net.state_dict(), ckpt_path)
             tqdm.write(f'  → New best checkpoint at epoch {epoch+1} (val={best_val:.6f})')
 
-        if (epoch + 1) % 5 == 0:
+        if True:
             torch.save({
                 'epoch': epoch,
                 'model_state_dict': net.state_dict(),
